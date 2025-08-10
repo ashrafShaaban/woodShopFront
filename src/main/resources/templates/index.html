@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="httpl://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="#{head.title}"></title>
+    <link rel="stylesheet" th:href="@{/css/main.css}" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+
+<th:block th:replace="~{fragements/header}"></th:block>
+<section class="woodTypes">
+    <div class="woodType">
+        <div class="overlay"></div>
+        <div class="img">
+            <img th:src="@{/img/mdf.jpg}" alt="">
+            <div class="wTinfo">
+                <h3>Mdf</h3>
+                <button> View Product</button>
+            </div>
+        </div>
+
+    </div>
+    <div class="woodType">
+        <div class="overlay"></div>
+        <div class="img">
+            <img th:src="@{/img/hpl.jpg}" alt="">
+            <div class="wTinfo">
+                <h3>Hpl</h3>
+                <button> View Product</button>
+            </div>
+        </div>
+
+    </div>
+    <div class="woodType">
+        <div class="overlay"></div>
+        <div class="img">
+            <img th:src="@{/img/hdf.jpg}" alt="">
+            <div class="wTinfo">
+                <h3>Hdf</h3>
+                <button> View Product</button>
+            </div>
+        </div>
+
+    </div>
+    <div class="woodType">
+        <div class="overlay"></div>
+        <div class="img">
+            <img th:src="@{/img/counter.jpg}" alt="">
+            <div class="wTinfo">
+                <h3>Counter</h3>
+                <button> View Product</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="welcome">
+
+    <div class="hey">
+
+    <h3>Welcome to El-DAHMAN</h3>
+    <p>With more than 20 years experience in the import of wood</p>
+    <h3>Crafting Quality and delivering Excellence</h3>
+    <p>Appreciate the beauty and longevity of premium-grade wood, acquired, and delivered with over 20 years of experience.</p>
+    <a th:href="@{/contact}">Book now</a>
+
+    </div>
+    <div class="img-box">
+     <div class="box">
+         <img th:src="@{/img/china.jpg}">
+         <h4>china</h4>
+     </div>
+        <div class="box">
+            <img th:src="@{/img/china.jpg}">
+            <h4>Russia</h4>
+        </div>
+        <div class="box">
+            <img th:src="@{/img/china.jpg}">
+            <h4>estonia</h4>
+        </div>
+    </div>
+
+</section>
+<section  class="service">
+     <h3>Our Services</h3>
+    <div class="ourService">
+        <ul>
+            <li>Supplying all wood</li>
+            <li>importing from abroad for others</li>
+            <li>ready-made doors and windows</li>
+            <li>all building wood</li>
+        </ul>
+        <div class="image-service">
+            <img th:src="@{/img/services.jpg}" />
+        </div>
+    </div>
+<!--    <div class="imgs">-->
+<!--        <img th:src="" />-->
+<!--    </div>-->
+</section>
+
+<section class="discover">
+    <h3>Discover our quality wooden products</h3>
+    <p>Explore our wide range of durable and beautiful wooden products for your next project</p>
+    <a th:href="@{/gallery}">Discover Now</a>
+</section>
+<th:block th:replace="~{fragements/footer}"></th:block>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<script th:src="@{/js/main.js}" ></script>
+</body>
+</html>

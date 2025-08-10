@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="httpl://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="#{nav.about}"></title>
+    <link rel="stylesheet" th:href="@{/css/main.css}" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<body>
+<th:block th:replace="~{fragements/header}"></th:block>
+ <div class="about">
+     <div class="img">
+      <img th:src="@{/img/wood.jpg}" />
+     </div>
+     <div class="info">
+         <h3>Al-Dahman for wood trading, general importing & exporting company was founded in 1989.</h3>
+         <p>The company is specialized in supplying all types of wood to all the contracting companies & different governmental agencies inside & outside Egypt.
+             We have a great ability to deal with any required orders locally or globally as a result of so many years of experience in the import and export field.
+             Our prices are incomparable as we import wood from the countries of origin, which means getting the product at the factory price directly.
+             Our company owns different departments and employees fully qualified to deal with the Labor market in different ways & languages.</p>
+     </div>
+ </div>
+
+ <div class="roles">
+     <div class="role">
+         <h3>Mission and Vision</h3>
+         <p>Our mission is to provide quality, logistical services and innovative solutions in supplying all kind ofservices to our customers over the world when importing any product to them.
+             As well as guarantee the on time delivery of the product as agreed with accuracy of implementation dependingon fully trained team and fully trained technicians.
+             Our vision is to become a leading company in import and export of wood over the world.</p>
+     </div>
+     <div class="role">
+         <h3>Our Values</h3>
+         <ul>
+         <li>speed</li>
+         <li>care</li>
+         <li>honesty</li>
+         <li>respect</li>
+         <li>commitment</li>
+         <li>integrity</li>
+         <li>fairness</li>
+       </ul>
+     </div>
+     <div class="role">
+         <h3>Business precedents</h3>
+         <ul>
+             <li>Sweden</li>
+             <li>Estonia</li>
+             <li>Lativa</li>
+             <li>Lithuania</li>
+             <li>Russia</li>
+             <li>Romania</li>
+             <li>China</li>
+             <li>Indoisa</li>
+             <li>India</li>
+             <li>America</li>
+         </ul>
+     </div>
+
+     <div class="role">
+         <h3>Company fields</h3>
+         <ul>
+             <li>Import, export and general supplies from all over the world.</li>
+             <li>All kind of wood & plywood trading.</li>
+             <li>Manufacturing all kinds of doors, windows and carpentry works of all kinds.</li>
+             <li>Construction wood - Reinforced wood - and Building timber.</li>
+             <li>Wholesale and retail sale through our sales outlets in Benha.</li>
+
+         </ul>
+     </div>
+
+ </div>
+<th:block th:replace="~{fragements/footer}"></th:block>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<script th:src="@{/js/main.js}" ></script>
+</body>
+</html>
